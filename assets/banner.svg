@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2A0010"/>
+    <stop offset="1" stop-color="#0D0B0D"/>
+  </linearGradient>
+  <radialGradient id="glow"><stop stop-color="#FF6B9A" stop-opacity=".28"/><stop offset="1" stop-color="#FF6B9A" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+<circle cx="1000" cy="60" r="330" fill="url(#glow)"/>
+<path d="M0 285 C240 220 370 390 650 275 S1000 190 1200 250" fill="none" stroke="#FF6B9A" stroke-opacity=".22" stroke-width="2"/>
+<text x="82" y="142" fill="#F5EBDD" font-family="Arial,sans-serif" font-size="26" letter-spacing="7">RAYGIRL</text>
+<text x="80" y="220" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="54" font-weight="700">Building with purpose.</text>
+<text x="84" y="270" fill="#FF9DBA" font-family="Arial,sans-serif" font-size="23">Full-Stack Software Engineer · Developer Educator</text>
+<rect x="84" y="302" width="74" height="5" rx="2.5" fill="#FF6B9A"/>
+</svg>
